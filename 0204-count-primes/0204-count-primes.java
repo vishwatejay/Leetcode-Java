@@ -1,5 +1,6 @@
 class Solution {
     public int countPrimes(int n) {
+        // Sieve of Eratosthenes
         if(n == 0 || n==1) return 0;
         boolean[] primes = new boolean[n];
         Arrays.fill(primes, true);
