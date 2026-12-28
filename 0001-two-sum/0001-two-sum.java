@@ -5,7 +5,7 @@ class Solution {
      for(int i=0; i<nums.length; i++){
         if(m.containsKey(target - nums[i])) return new int[] {i, m.get(target - nums[i])};
 
-        m.merge(nums[i], i, Integer::sum);
+        m.put(nums[i], i);
      }
      return new int[] {};   
     }
